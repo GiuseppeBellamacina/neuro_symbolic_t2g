@@ -45,7 +45,7 @@ rationale for the removals lives in `docs/RECOVERY_REPORT.md` §9b.
 | `T2G_PIPELINE_REVIEW.md` | HISTORICAL — superseded | Root-cause forensics for three real training bugs: the unsloth `position_ids` RoPE broadcast crash, the `grpo_accumulated_loss` Half/Float dtype bug, and the `prompt_len`-not-reset bug that produced garbage output. Survives elsewhere only as a one-line code comment. |
 | `METRICS.md` | HISTORICAL — code deleted | The only definition of the masked-mass / masked-entropy grammar diagnostics. `grammar.track_diagnostics` still emits these, so removing this doc leaves an undocumented live metric. |
 | `RESEARCH_REPORT.md` | HISTORICAL — superseded | Project overview and the symbolic-reward design rationale. Partially survives via `docs/report/chapters/*.tex`. |
-| `FINDINGS.md` | **CURRENT on `improvement`** | Holds the historical results table with run IDs. On `edit-rewards` this was **rewritten** down to an 8-line disclaimer, so the numeric record survives only here. |
+| `FINDINGS.md` | **HISTORICAL — superseded** | Holds the historical results table with run IDs. On `edit-rewards` this was **rewritten** down to an 8-line disclaimer, so the numeric record survives only here. |
 
 ## Companion artifacts
 

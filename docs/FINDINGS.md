@@ -1,5 +1,16 @@
 # Findings della Campagna — Decomposizione + Ablation
 
+> **Documento storico (campagna di settembre 2026), superato.**
+> Le conclusioni di questo file, in particolare il Finding 1 ("GRPO-from-SFT
+> degrada il modello SFT"), non rappresentano i risultati attuali.
+> Risultati attuali su ASLG-PC12 (ROUGE-L / exact match):
+> - baseline a regole: 0,9685 / 0,5865
+> - SFT: 0,9681 / 0,7662
+> - SFT→GRPO zero-shot: 0,9744 / 0,8095
+> - SFT→GRPO few-shot: 0,9628 / 0,7296
+> Il GRPO non degrada in modo sostanziale una policy SFT già convergente.
+> Vedi docs/latex/capitoli/11_risultati.tex e 14_conclusioni.tex.
+
 **Data**: settembre 2026
 **Protocollo**: eval 2000 prompt × 5 sample, T=0.7, metriche v2 (vedi `EVALUATION.md`)
 **Fonte dati**: `experiments/results/qwen25-05b-*/run_*/` + `experiments/logs/*/run_*/output.log`
